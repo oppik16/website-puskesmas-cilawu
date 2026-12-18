@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Portal Resmi UPT Puskesmas Cilawu, Kabupaten Garut. Informasi layanan Integrasi Layanan Primer (ILP Klaster 1-5), Jadwal Poli, UGD 24 Jam, Alur Pendaftaran, Zona Integritas, dan Pengaduan Masyarakat.">
+  <meta name="theme-color" content="#0F7A43">
+  <title>UPT Puskesmas Cilawu — Melayani dengan PASTI | Kab. Garut</title>
+
+  <link rel="icon" type="image/png" href="assets/img/logo-cilawu.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#konten-utama" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- TOP EMERGENCY & LIVE STATUS BAR -->
+  <div class="topbar" role="region" aria-label="Informasi Darurat dan Jam Layanan">
+    <div class="container topbar-inner">
+      <div class="topbar-status">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span class="topbar-ugd"><strong>UGD &amp; Persalinan 24 Jam:</strong> BUKA</span>
+        <span class="topbar-sep" aria-hidden="true">•</span>
+        <span id="live-poli-status" class="topbar-poli">Memuat status Poli Rawat Jalan...</span>
+      </div>
+      <div class="topbar-actions">
+        <a href="tel:+6287747058044" class="topbar-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+62 877-4705-8044</span>
+        </a>
+        <span class="topbar-sep hide-sm" aria-hidden="true">|</span>
+        <span class="topbar-clock hide-sm" id="live-wib-clock" aria-live="off">WIB</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER NAVIGATION -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda UPT Puskesmas Cilawu">
+        <img src="assets/img/logo-cilawu.png" alt="Logo UPT Puskesmas Cilawu" class="brand-logo" width="48" height="48">
+        <div class="brand-text">
+          <span class="brand-name">UPT Puskesmas Cilawu</span>
+          <span class="brand-sub">Dinas Kesehatan Kabupaten Garut</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link">Beranda</a></li>
+          <li><a href="#layanan-ilp" class="nav-link">Layanan ILP</a></li>
+          <li><a href="#jadwal-alur" class="nav-link">Jadwal &amp; Alur</a></li>
+          <li><a href="#zona-integritas" class="nav-link">Zona Integritas</a></li>
+          <li><a href="#kegiatan" class="nav-link">Kegiatan</a></li>
+          <li><a href="#pengaduan" class="nav-link">Pengaduan &amp; IKM</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta-wrap">
+        <a href="#pengaduan" class="btn btn-primary btn-sm">Layanan &amp; WA</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu navigasi">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- HERO SECTION -->
+    <section class="hero" id="beranda">
+      <div class="hero-bg-shapes" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Integrasi Layanan Primer (ILP) • Kabupaten Garut</span>
+          </div>
+          <h1 class="hero-title">
+            Melayani Masyarakat Cilawu dengan <span class="text-gold">PASTI</span>
+          </h1>
+          <p class="hero-lead">
+            UPT Puskesmas Cilawu hadir memberikan pelayanan kesehatan tingkat pertama yang ramah, bermutu, transparan, dan terintegrasi untuk seluruh siklus kehidupan masyarakat Kecamatan Cilawu.
+          </p>
+
+          <div class="pasti-pills" aria-label="Nilai Budaya Kerja PASTI">
+            <span class="pasti-chip"><strong>P</strong>rofesional</span>
+            <span class="pasti-chip"><strong>A</strong>manah</span>
+            <span class="pasti-chip"><strong>S</strong>igap</span>
+            <span class="pasti-chip"><strong>T</strong>anggung Jawab</span>
+            <span class="pasti-chip"><strong>I</strong>novatif</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#jadwal-alur" class="btn btn-gold btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>Cek Jadwal &amp; Alur Daftar</span>
+            </a>
+            <a href="https://wa.me/6287747058044?text=Halo%20UPT%20Puskesmas%20Cilawu%2C%20saya%20ingin%20menanyakan%20informasi%20layanan%20kesehatan." target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>WhatsApp Resmi</span>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>24 Jam</strong>
+              <span>UGD &amp; Persalinan (DTP)</span>
+            </div>
+            <div class="trust-item">
+              <strong>5 Klaster</strong>
+              <span>Integrasi Layanan Primer</span>
+            </div>
+            <div class="trust-item">
+              <strong>WBK / WBBM</strong>
+              <span>Komitmen Zona Integritas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-frame">
+            <img src="assets/img/hero-orientasi.jpg" alt="Suasana kegiatan pelayanan dan orientasi tim UPT Puskesmas Cilawu" class="hero-img" width="1200" height="900">
+            <div class="hero-floating-card hero-float-top">
+              <div class="float-icon float-icon-red" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M2 12h20"/></svg>
+              </div>
+              <div>
+                <strong>UGD &amp; Rawat Inap</strong>
+                <span>Siaga 24 Jam Setiap Hari</span>
+              </div>
+            </div>
+            <div class="hero-floating-card hero-float-bottom">
+              <img src="assets/img/logo-cilawu.png" alt="" class="float-logo" width="44" height="44" aria-hidden="true">
+              <div>
+                <strong>Cilawu Sehat</strong>
+                <span>Jl. Raya Garut–Tasik KM.08, Cilawu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK ACCESS STRIP -->
+    <section class="quick-strip" aria-label="Akses Cepat Layanan">
+      <div class="container quick-grid">
+        <a href="#layanan-ilp" class="quick-card">
+          <div class="quick-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <div>
+            <h2>Layanan ILP</h2>
+            <p>Klaster 1–5 seluruh siklus hidup</p>
+          </div>
+        </a>
+        <a href="#jadwal-alur" class="quick-card">
+          <div class="quick-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <h2>Jadwal Poli</h2>
+            <p>Rawat jalan, KIA, Gigi &amp; UGD</p>
+          </div>
+        </a>
+        <a href="#alur-bpjs" class="quick-card">
+          <div class="quick-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+          </div>
+          <div>
+            <h2>Alur &amp; BPJS</h2>
+            <p>Syarat berkas &amp; tarif transparan</p>
+          </div>
+        </a>
+        <a href="#pengaduan" class="quick-card quick-card-accent">
+          <div class="quick-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h2>Pengaduan &amp; IKM</h2>
+            <p>Sampaikan aspirasi secara aman</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- LAYANAN ILP (KLASTER 1 - 5) -->
+    <section class="section" id="layanan-ilp">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Integrasi Layanan Primer (ILP)</span>
+          <h2 class="section-title">Pelayanan Terpadu Berdasarkan Klaster</h2>
+          <p class="section-desc">
+            UPT Puskesmas Cilawu menerapkan transformasi layanan primer Kementerian Kesehatan RI melalui 5 Klaster pelayanan yang menyeluruh, proaktif, dan mudah diakses masyarakat.
+          </p>
+        </div>
+
+        <div class="cluster-tabs" role="tablist" aria-label="Pilih Klaster Layanan ILP">
+          <button type="button" class="cluster-tab is-active" role="tab" aria-selected="true" aria-controls="panel-k1" id="tab-k1" data-cluster="k1">
+            <span class="tab-num">Klaster 1</span>
+            <span class="tab-label">Manajemen</span>
+          </button>
+          <button type="button" class="cluster-tab" role="tab" aria-selected="false" aria-controls="panel-k2" id="tab-k2" data-cluster="k2">
+            <span class="tab-num">Klaster 2</span>
+            <span class="tab-label">Ibu &amp; Anak</span>
+          </button>
+          <button type="button" class="cluster-tab" role="tab" aria-selected="false" aria-controls="panel-k3" id="tab-k3" data-cluster="k3">
+            <span class="tab-num">Klaster 3</span>
+            <span class="tab-label">Dewasa &amp; Lansia</span>
+          </button>
+          <button type="button" class="cluster-tab" role="tab" aria-selected="false" aria-controls="panel-k4" id="tab-k4" data-cluster="k4">
+            <span class="tab-num">Klaster 4</span>
+            <span class="tab-label">Penyakit Menular</span>
+          </button>
+          <button type="button" class="cluster-tab" role="tab" aria-selected="false" aria-controls="panel-k5" id="tab-k5" data-cluster="k5">
+            <span class="tab-num">Klaster 5</span>
+            <span class="tab-label">Lintas Klaster</span>
+          </button>
+        </div>
+
+        <div class="cluster-panels">
+          <!-- KLASTER 1 -->
+          <article class="cluster-panel is-active" id="panel-k1" role="tabpanel" aria-labelledby="tab-k1">
+            <div class="panel-grid">
+              <div>
+                <span class="panel-tag">Klaster 1 • Tata Kelola &amp; Mutu</span>
+                <h3>Manajemen Puskesmas</h3>
+                <p>Mengelola perencanaan, ketatausahaan, sumber daya manusia, peningkatan mutu, keselamatan pasien, serta koordinasi jejaring Pustu, Posyandu, dan lintas sektor Kecamatan Cilawu.</p>
+                <ul class="check-list">
+                  <li>Ketatausahaan, Kepegawaian &amp; Administrasi Umum</li>
+                  <li>Manajemen Mutu, Akreditasi &amp; Keselamatan Pasien</li>
+                  <li>Manajemen Jejaring Pustu, Posyandu &amp; Lintas Sektor</li>
+                  <li>Sistem Informasi Kesehatan &amp; Pengelolaan Pengaduan</li>
+                </ul>
+              </div>
+              <div class="panel-highlight">
+                <h4>Komitmen Tata Kelola</h4>
+                <p>Pelaksanaan <strong>Lokakarya Mini Bulanan &amp; Triwulan Lintas Sektor</strong> rutin bersama Forkopimcam, desa, dan kader untuk memastikan layanan menjangkau seluruh desa di Kecamatan Cilawu.</p>
+                <a href="#zona-integritas" class="link-arrow">Lihat Maklumat &amp; Zona Integritas →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- KLASTER 2 -->
+          <article class="cluster-panel" id="panel-k2" role="tabpanel" aria-labelledby="tab-k2" hidden>
+            <div class="panel-grid">
+              <div>
+                <span class="panel-tag">Klaster 2 • Kesehatan Ibu, Bayi, Balita &amp; Remaja</span>
+                <h3>Layanan Ibu dan Anak</h3>
+                <p>Pendampingan kesehatan menyeluruh sejak masa kehamilan, persalinan, nifas, tumbuh kembang balita, hingga kesehatan usia sekolah dan remaja.</p>
+                <ul class="check-list">
+                  <li>Pemeriksaan Kehamilan (ANC Terpadu) &amp; Kelas Ibu Hamil</li>
+                  <li>Pelayanan Persalinan Normal 24 Jam &amp; Kunjungan Nifas</li>
+                  <li>Imunisasi Dasar Lengkap, Pemantauan Gizi &amp; Pencegahan Stunting</li>
+                  <li>Kesehatan Anak Prasekolah, UKS/UKGS &amp; Pelayanan Ramah Remaja (PKPR)</li>
+                </ul>
+              </div>
+              <div class="panel-highlight">
+                <h4>Tips Kunjungan Ibu &amp; Anak</h4>
+                <p>Harap selalu membawa <strong>Buku KIA (Buku Pink)</strong> setiap kali berkunjung untuk pencatatan riwayat kehamilan, imunisasi, serta kurva pertumbuhan buah hati.</p>
+                <a href="#jadwal-alur" class="link-arrow">Cek Jadwal Poli KIA &amp; Imunisasi →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- KLASTER 3 -->
+          <article class="cluster-panel" id="panel-k3" role="tabpanel" aria-labelledby="tab-k3" hidden>
+            <div class="panel-grid">
+              <div>
+                <span class="panel-tag">Klaster 3 • Usia Produktif &amp; Lanjut Usia</span>
+                <h3>Layanan Usia Dewasa &amp; Lansia</h3>
+                <p>Fokus pada pencegahan, deteksi dini Penyakit Tidak Menular (PTM), pemeriksaan kesehatan berkala, serta pengelolaan penyakit kronis agar tetap produktif dan sehat.</p>
+                <ul class="check-list">
+                  <li>Pemeriksaan Umum &amp; Konsultasi Kesehatan Usia Dewasa</li>
+                  <li>Skrining &amp; Pengendalian Hipertensi, Diabetes Melitus &amp; Kolesterol</li>
+                  <li>Program Cek Kesehatan Gratis (CKG) &amp; Prolanis</li>
+                  <li>Pelayanan Santun Lansia &amp; Pembinaan Posyandu Lansia</li>
+                </ul>
+              </div>
+              <div class="panel-highlight">
+                <h4>Program Cek Kesehatan Gratis (CKG)</h4>
+                <p>Manfaatkan layanan skrining kesehatan berkala untuk mendeteksi faktor risiko penyakit sejak dini di Poli Dewasa/Lansia maupun Posyandu wilayah kerja Puskesmas Cilawu.</p>
+                <a href="#pengaduan" class="link-arrow">Tanya Info CKG via WhatsApp →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- KLASTER 4 -->
+          <article class="cluster-panel" id="panel-k4" role="tabpanel" aria-labelledby="tab-k4" hidden>
+            <div class="panel-grid">
+              <div>
+                <span class="panel-tag">Klaster 4 • Pencegahan &amp; Kesehatan Lingkungan</span>
+                <h3>Penanggulangan Penyakit Menular</h3>
+                <p>Pengendalian penyakit menular secara cepat dan terukur melalui surveilans epidemiologi, penemuan kasus aktif, pengobatan tuntas, serta pengawasan kesehatan lingkungan.</p>
+                <ul class="check-list">
+                  <li>Pelayanan &amp; Pengobatan Tuntas Tuberkulosis (TB Paru)</li>
+                  <li>Pencegahan &amp; Penanggulangan DBD, Diare, ISPA &amp; Hepatitis</li>
+                  <li>Konseling VCT/HIV-IMS &amp; Surveilans Penyakit Berpotensi KLB</li>
+                  <li>Inspeksi Kesehatan Lingkungan, Air Bersih &amp; Gerakan ASRI</li>
+                </ul>
+              </div>
+              <div class="panel-highlight">
+                <h4>Deteksi Dini &amp; Respon Cepat</h4>
+                <p>Batuk lebih dari 2 minggu atau demam tinggi mendadak di lingkungan sekitar? Segera periksakan diri ke Puskesmas Cilawu atau laporkan ke kader kesehatan desa setempat.</p>
+                <a href="tel:+6287747058044" class="link-arrow">Hubungi Petugas Sekarang →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- KLASTER 5 -->
+          <article class="cluster-panel" id="panel-k5" role="tabpanel" aria-labelledby="tab-k5" hidden>
+            <div class="panel-grid">
+              <div>
+                <span class="panel-tag panel-tag-red">Klaster 5 • Kegawatdaruratan &amp; Penunjang</span>
+                <h3>Pelayanan Lintas Klaster</h3>
+                <p>Layanan kegawatdaruratan 24 jam, rawat inap, kesehatan gigi dan mulut, serta penunjang diagnostik dan kefarmasian yang mendukung seluruh klaster layanan.</p>
+                <ul class="check-list">
+                  <li><strong>UGD 24 Jam</strong> &amp; Penanganan Kegawatdaruratan Medis</li>
+                  <li>Rawat Inap (Puskesmas DTP) &amp; Ruang Bersalin 24 Jam</li>
+                  <li>Poli Kesehatan Gigi dan Mulut (Tambal, Cabut, Edukasi)</li>
+                  <li>Laboratorium Klinik, Farmasi/Apotek &amp; Rekam Medis Terpadu</li>
+                </ul>
+              </div>
+              <div class="panel-highlight panel-highlight-red">
+                <h4>Kondisi Gawat Darurat?</h4>
+                <p>Pasien gawat darurat langsung dilayani di <strong>Ruang UGD 24 Jam</strong> tanpa harus mengantre di loket rawat jalan. Layanan ambulans rujukan siap dikoordinasikan sesuai indikasi medis.</p>
+                <a href="tel:+6287747058044" class="link-arrow">Panggil Layanan Darurat →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JADWAL PELAYANAN & ALUR PENDAFTARAN -->
+    <section class="section section-alt" id="jadwal-alur">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Informasi Pasien</span>
+          <h2 class="section-title">Jadwal Pelayanan &amp; Alur Pendaftaran</h2>
+          <p class="section-desc">
+            Pastikan Anda mengetahui jam loket pendaftaran dan dokumen yang perlu dibawa agar proses pelayanan berlangsung cepat dan nyaman.
+          </p>
+        </div>
+
+        <div class="schedule-toolbar">
+          <div class="filter-group" role="group" aria-label="Filter jenis layanan">
+            <button type="button" class="filter-btn is-active" data-filter="all">Semua Layanan</button>
+            <button type="button" class="filter-btn" data-filter="rawat-jalan">Rawat Jalan</button>
+            <button type="button" class="filter-btn" data-filter="24-jam">Siaga 24 Jam</button>
+            <button type="button" class="filter-btn" data-filter="penunjang">Penunjang</button>
+          </div>
+          <div class="schedule-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <span>Waktu dalam WIB • Sesuaikan jika ada perubahan hari libur nasional</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Unit / Poli Layanan</th>
+                <th scope="col">Hari Pelayanan</th>
+                <th scope="col">Jam Loket / Layanan</th>
+                <th scope="col">Keterangan</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-tbody">
+              <tr data-cat="24-jam">
+                <td><strong>UGD &amp; Ruang Bersalin (PONED/DTP)</strong></td>
+                <td>Setiap Hari (Senin – Minggu)</td>
+                <td><span class="time-badge time-badge-red">24 Jam Nonstop</span></td>
+                <td>Penanganan darurat, rawat inap &amp; persalinan</td>
+              </tr>
+              <tr data-cat="rawat-jalan">
+                <td><strong>Loket Pendaftaran Rawat Jalan</strong></td>
+                <td>Senin – Kamis / Jumat / Sabtu</td>
+                <td>07.30 – 12.00 • Jum: 07.30 – 10.30 • Sab: 07.30 – 11.30</td>
+                <td>Pelayanan poli selesai hingga seluruh antrean terlayani</td>
+              </tr>
+              <tr data-cat="rawat-jalan">
+                <td><strong>Poli Umum / Dewasa &amp; Lansia (Klaster 3)</strong></td>
+                <td>Senin – Sabtu</td>
+                <td>08.00 – 14.00 WIB</td>
+                <td>Pemeriksaan umum, PTM, CKG &amp; rujukan</td>
+              </tr>
+              <tr data-cat="rawat-jalan">
+                <td><strong>Poli KIA, KB &amp; Anak (Klaster 2)</strong></td>
+                <td>Senin – Sabtu</td>
+                <td>08.00 – 14.00 WIB</td>
+                <td>ANC, MTBS, KB, Imunisasi sesuai jadwal rutin</td>
+              </tr>
+              <tr data-cat="rawat-jalan">
+                <td><strong>Poli Gigi &amp; Mulut (Klaster 5)</strong></td>
+                <td>Senin – Sabtu</td>
+                <td>08.00 – 13.30 WIB</td>
+                <td>Pemeriksaan, tambal, cabut &amp; konsultasi gigi</td>
+              </tr>
+              <tr data-cat="rawat-jalan">
+                <td><strong>Klinik TB / Penyakit Menular (Klaster 4)</strong></td>
+                <td>Senin – Sabtu</td>
+                <td>08.00 – 13.30 WIB</td>
+                <td>Konseling, pengambilan OAT &amp; skrining kontak</td>
+              </tr>
+              <tr data-cat="penunjang">
+                <td><strong>Laboratorium &amp; Farmasi (Klaster 5)</strong></td>
+                <td>Senin – Sabtu</td>
+                <td>08.00 – 14.00 WIB</td>
+                <td>Cek darah rutin, gula darah, kolesterol, urin &amp; obat</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- ALUR PENDAFTARAN & BPJS -->
+        <div class="alur-wrapper" id="alur-bpjs">
+          <h3 class="sub-heading">Alur Pendaftaran Pasien Rawat Jalan</h3>
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">01</span>
+              <h4>Ambil Nomor Antrean</h4>
+              <p>Datang ke area pendaftaran sesuai jam loket dan ambil nomor antrean (prioritas tersedia bagi lansia, ibu hamil &amp; disabilitas).</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">02</span>
+              <h4>Verifikasi Berkas</h4>
+              <p>Tunjukkan <strong>KTP/KK</strong> dan <strong>Kartu BPJS/KIS aktif</strong> (atau Mobile JKN) kepada petugas loket untuk pendaftaran rekam medis.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">03</span>
+              <h4>Pemeriksaan di Klaster</h4>
+              <p>Menunggu panggilan di ruang tunggu klaster/poli tujuan untuk pemeriksaan dokter/bidan/perawat serta pemeriksaan laboratorium jika diperlukan.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">04</span>
+              <h4>Farmasi &amp; Edukasi</h4>
+              <p>Ambil obat di ruang farmasi disertai informasi aturan pakai obat oleh apoteker/petugas farmasi, lalu pasien dapat pulang.</p>
+            </div>
+          </div>
+
+          <div class="bpjs-grid">
+            <div class="info-box">
+              <div class="info-box-head">
+                <span class="info-icon" aria-hidden="true">✓</span>
+                <h4>Persyaratan Dokumen Wajib</h4>
+              </div>
+              <ul class="check-list">
+                <li><strong>Pasien BPJS / JKN-KIS:</strong> KTP/KK + Kartu BPJS/KIS aktif (Faskes 1 UPT Puskesmas Cilawu) atau aplikasi Mobile JKN.</li>
+                <li><strong>Pasien Umum:</strong> KTP / Kartu Identitas yang berlaku.</li>
+                <li><strong>Ibu Hamil / Balita:</strong> Membawa Buku KIA (Buku Pink).</li>
+                <li><strong>Pasien Gawat Darurat:</strong> Langsung menuju Ruang UGD 24 Jam; administrasi dapat menyusul.</li>
+              </ul>
+            </div>
+
+            <div class="info-box info-box-emerald">
+              <div class="info-box-head">
+                <span class="info-icon" aria-hidden="true">Rp</span>
+                <h4>Transparansi Tarif &amp; Kepesertaan</h4>
+              </div>
+              <ul class="check-list">
+                <li><strong>Peserta BPJS / JKN-KIS Aktif:</strong> <strong>Gratis (Rp 0)</strong> untuk seluruh pelayanan sesuai ketentuan jaminan kesehatan nasional.</li>
+                <li><strong>Pasien Umum:</strong> Retribusi mengacu resmi pada <strong>Peraturan Daerah (Perda) Kabupaten Garut</strong> yang berlaku dengan bukti kuitansi resmi.</li>
+                <li><strong>Tanpa Pungutan Liar:</strong> Seluruh petugas berkomitmen menolak segala bentuk gratifikasi dan pungli.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZONA INTEGRITAS & MAKLUMAT PELAYANAN -->
+    <section class="section" id="zona-integritas">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Transparansi &amp; Akuntabilitas</span>
+          <h2 class="section-title">Maklumat Pelayanan &amp; Zona Integritas</h2>
+          <p class="section-desc">
+            Komitmen penuh pimpinan dan seluruh staf UPT Puskesmas Cilawu dalam mewujudkan Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih Melayani (WBBM).
+          </p>
+        </div>
+
+        <div class="zi-grid">
+          <div class="maklumat-card">
+            <div class="maklumat-badge">MAKLUMAT PELAYANAN</div>
+            <blockquote>
+              “Dengan ini, kami Pimpinan beserta seluruh Staf <strong>UPT Puskesmas Cilawu</strong> menyatakan sanggup menyelenggarakan pelayanan sesuai standar pelayanan yang telah ditetapkan, memberikan pelayanan sesuai dengan kewajiban, dan melakukan perbaikan secara terus-menerus. Apabila tidak menepati janji ini, kami siap menerima sanksi dan/atau memberikan kompensasi sesuai peraturan perundang-undangan yang berlaku.”
+            </blockquote>
+            <div class="maklumat-footer">
+              <img src="assets/img/logo-cilawu.png" alt="Logo UPT Puskesmas Cilawu" width="44" height="44">
+              <div>
+                <strong>Pimpinan &amp; Seluruh Pegawai UPT Puskesmas Cilawu</strong>
+                <span>Dinas Kesehatan Kabupaten Garut</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="zi-pillars">
+            <div class="pillar-card">
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Bebas Pungli &amp; Gratifikasi</h3>
+                <p>Menolak segala bentuk imbalan di luar ketentuan resmi demi menjaga integritas dan keadilan bagi seluruh pasien.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Standar Pelayanan Terbuka</h3>
+                <p>Jadwal, syarat pendaftaran, alur layanan, dan ketentuan tarif dipublikasikan secara jelas dan mudah diakses warga.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>Tindak Lanjut Pengaduan Cepat</h3>
+                <p>Setiap kritik, saran, dan pengaduan masyarakat dicatat, diverifikasi, serta ditindaklanjuti secara bertanggung jawab.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">04</span>
+              <div>
+                <h3>Terhubung dengan SP4N-LAPOR!</h3>
+                <p>Selain kanal internal Puskesmas, masyarakat juga dapat menyampaikan laporan melalui portal resmi <a href="https://www.lapor.go.id/" target="_blank" rel="noopener noreferrer" class="inline-link">lapor.go.id</a>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOKUMENTASI & KEGIATAN TERBARU -->
+    <section class="section section-alt" id="kegiatan">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="eyebrow">Sorotan &amp; Dokumentasi</span>
+            <h2 class="section-title">Kegiatan UPT Puskesmas Cilawu</h2>
+          </div>
+          <a href="https://www.instagram.com/puskesmas_cilawu/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+            Ikuti @puskesmas_cilawu →
+          </a>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <button type="button" class="gallery-trigger" data-img="assets/img/galeri-lokmin-cover.jpg" data-title="Lokakarya Mini Triwulan Lintas Sektor Kecamatan Cilawu" data-desc="Forum sinergi UPT Puskesmas Cilawu bersama Forkopimcam, unsur pemerintahan kecamatan, desa, dan kader dalam evaluasi capaian program serta penguatan layanan kesehatan masyarakat.">
+              <img src="assets/img/galeri-lokmin-cover.jpg" alt="Lokakarya Mini Triwulan Lintas Sektor Kecamatan Cilawu" loading="lazy" width="720" height="960">
+              <span class="gallery-tag">Lintas Sektor</span>
+            </button>
+            <div class="gallery-body">
+              <span class="gallery-meta">Desember 2026 • Kecamatan Cilawu</span>
+              <h3>Lokakarya Mini Triwulan Lintas Sektor</h3>
+              <p>Evaluasi capaian program Cek Kesehatan Gratis (CKG) &amp; penyerapan aspirasi lintas sektor demi Cilawu Sehat.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <button type="button" class="gallery-trigger" data-img="assets/img/galeri-pemaparan.jpg" data-title="Orientasi Klaster 2 (Ibu & Anak) — Integrasi Layanan Primer" data-desc="Pembekalan standar operasional dan alur pelayanan Klaster 2 bagi peserta orientasi di aula UPT Puskesmas Cilawu.">
+              <img src="assets/img/galeri-pemaparan.jpg" alt="Pemaparan materi Orientasi Klaster 2 UPT Puskesmas Cilawu" loading="lazy" width="1000" height="750">
+              <span class="gallery-tag">Klaster 2 ILP</span>
+            </button>
+            <div class="gallery-body">
+              <span class="gallery-meta">Desember 2026 • Aula Puskesmas</span>
+              <h3>Orientasi Klaster 2 (Ibu &amp; Anak)</h3>
+              <p>Penguatan kompetensi tim dan alur layanan terpadu Ibu Hamil, Bayi, Balita &amp; Remaja dalam konsep ILP.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <button type="button" class="gallery-trigger" data-img="assets/img/galeri-diskusi.jpg" data-title="Sesi Diskusi & Tanya Jawab Interaktif" data-desc="Peserta orientasi aktif berdiskusi dan menyampaikan pertanyaan bersama tim pembimbing Klaster 2.">
+              <img src="assets/img/galeri-diskusi.jpg" alt="Sesi tanya jawab interaktif Orientasi Klaster 2" loading="lazy" width="1000" height="750">
+              <span class="gallery-tag">Pembinaan SDM</span>
+            </button>
+            <div class="gallery-body">
+              <span class="gallery-meta">Desember 2026 • Diskusi Interaktif</span>
+              <h3>Diskusi &amp; Penyampaian Motivasi Peserta</h3>
+              <p>Ruang dialog terbuka untuk menyamakan persepsi pelayanan ramah, sigap, dan berkualitas bagi warga Cilawu.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENGADUAN MASYARAKAT & SURVEI IKM (SECURITY HARDENED) -->
+    <section class="section" id="pengaduan">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Kanal Resmi &amp; Terproteksi</span>
+          <h2 class="section-title">Pengaduan Masyarakat &amp; Survei Kepuasan (IKM)</h2>
+          <p class="section-desc">
+            Suara Anda sangat berarti untuk meningkatkan kualitas layanan kami. Formulir ini dilengkapi validasi ketat, perlindungan anti-spam, dan tanpa pelacakan pihak ketiga.
+          </p>
+        </div>
+
+        <div class="form-layout">
+          <div class="form-card">
+            <div class="form-mode-tabs" role="tablist" aria-label="Pilih jenis formulir">
+              <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" id="mode-pengaduan" data-mode="pengaduan">
+                Formulir Pengaduan / Saran
+              </button>
+              <button type="button" class="mode-tab" role="tab" aria-selected="false" id="mode-ikm" data-mode="ikm">
+                Survei Kepuasan (IKM)
+              </button>
+            </div>
+
+            <!-- PRIVACY NOTICE (UU PDP) -->
+            <div class="privacy-banner" role="note">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <p><strong>Perlindungan Data Pribadi (UU PDP):</strong> Demi privasi Anda, mohon <em>tidak</em> menuliskan NIK lengkap, kata sandi, atau rincian rekam medis rahasia pada formulir ini.</p>
+            </div>
+
+            <!-- FORM 1: PENGADUAN -->
+            <form id="form-pengaduan" class="secure-form" novalidate autocomplete="off">
+              <!-- Honeypot anti-bot field (must stay empty) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="hp-website">Jangan isi kolom ini</label>
+                <input type="text" id="hp-website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="p-nama">Nama Lengkap / Inisial <span class="req">*</span></label>
+                  <input type="text" id="p-nama" name="nama" maxlength="60" required placeholder="Contoh: Ibu Siti / Ahmad R.">
+                  <small class="field-err" id="err-p-nama" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="p-wa">Nomor WhatsApp / HP <span class="req">*</span></label>
+                  <input type="tel" id="p-wa" name="wa" maxlength="16" required placeholder="Contoh: 081234567890">
+                  <small class="field-err" id="err-p-wa" aria-live="polite"></small>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="p-unit">Unit / Poli Terkait <span class="req">*</span></label>
+                  <select id="p-unit" name="unit" required>
+                    <option value="">-- Pilih Unit Layanan --</option>
+                    <option value="Loket Pendaftaran">Loket Pendaftaran</option>
+                    <option value="Klaster 2 (KIA / Ibu & Anak)">Klaster 2 (KIA / Ibu &amp; Anak)</option>
+                    <option value="Klaster 3 (Poli Umum / Dewasa & Lansia)">Klaster 3 (Poli Umum / Dewasa &amp; Lansia)</option>
+                    <option value="Klaster 4 (Penyakit Menular / Kesling)">Klaster 4 (Penyakit Menular / Kesling)</option>
+                    <option value="UGD 24 Jam / Rawat Inap">UGD 24 Jam / Rawat Inap</option>
+                    <option value="Poli Gigi / Laboratorium / Farmasi">Poli Gigi / Laboratorium / Farmasi</option>
+                    <option value="Sarana Prasarana / Lainnya">Sarana Prasarana / Lainnya</option>
+                  </select>
+                  <small class="field-err" id="err-p-unit" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="p-jenis">Kategori Pesan <span class="req">*</span></label>
+                  <select id="p-jenis" name="jenis" required>
+                    <option value="Saran Perbaikan">Saran Perbaikan</option>
+                    <option value="Pengaduan Pelayanan">Pengaduan Pelayanan</option>
+                    <option value="Permintaan Informasi">Permintaan Informasi</option>
+                    <option value="Apresiasi Petugas">Apresiasi Petugas</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="p-pesan">Uraian Pengaduan / Saran <span class="req">*</span></label>
+                <textarea id="p-pesan" name="pesan" rows="4" maxlength="500" required placeholder="Tuliskan masukan atau kronologi secara jelas dan sopan (maks. 500 karakter)..."></textarea>
+                <div class="field-meta">
+                  <small class="field-err" id="err-p-pesan" aria-live="polite"></small>
+                  <small class="char-count" id="count-p-pesan">0 / 500</small>
+                </div>
+              </div>
+
+              <div class="field consent-field">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="p-setuju" required>
+                  <span>Saya menyatakan informasi ini benar dan bersedia dikirimkan ke kanal resmi UPT Puskesmas Cilawu.</span>
+                </label>
+                <small class="field-err" id="err-p-setuju" aria-live="polite"></small>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg" id="btn-submit-pengaduan">
+                  Verifikasi &amp; Siapkan Pengiriman Aman
+                </button>
+              </div>
+
+              <div id="pengaduan-result" class="result-box" hidden aria-live="polite"></div>
+            </form>
+
+            <!-- FORM 2: SURVEI IKM -->
+            <form id="form-ikm" class="secure-form" novalidate autocomplete="off" hidden>
+              <div class="hp-field" aria-hidden="true">
+                <label for="hp-ikm">Jangan isi</label>
+                <input type="text" id="hp-ikm" name="company" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="field">
+                <label>Bagaimana penilaian Anda terhadap pelayanan UPT Puskesmas Cilawu hari ini? <span class="req">*</span></label>
+                <div class="ikm-rating-grid" role="radiogroup" aria-label="Tingkat kepuasan pelayanan">
+                  <label class="ikm-option">
+                    <input type="radio" name="ikm_nilai" value="Sangat Puas (4/4)" required>
+                    <span class="ikm-card">
+                      <strong class="ikm-score">4</strong>
+                      <span>Sangat Puas</span>
+                    </span>
+                  </label>
+                  <label class="ikm-option">
+                    <input type="radio" name="ikm_nilai" value="Puas (3/4)">
+                    <span class="ikm-card">
+                      <strong class="ikm-score">3</strong>
+                      <span>Puas</span>
+                    </span>
+                  </label>
+                  <label class="ikm-option">
+                    <input type="radio" name="ikm_nilai" value="Cukup Puas (2/4)">
+                    <span class="ikm-card">
+                      <strong class="ikm-score">2</strong>
+                      <span>Cukup</span>
+                    </span>
+                  </label>
+                  <label class="ikm-option">
+                    <input type="radio" name="ikm_nilai" value="Kurang Puas (1/4)">
+                    <span class="ikm-card">
+                      <strong class="ikm-score">1</strong>
+                      <span>Perlu Perbaikan</span>
+                    </span>
+                  </label>
+                </div>
+                <small class="field-err" id="err-ikm-nilai" aria-live="polite"></small>
+              </div>
+
+              <div class="field">
+                <label for="ikm-unit">Unit yang Dikunjungi <span class="req">*</span></label>
+                <select id="ikm-unit" name="ikm_unit" required>
+                  <option value="">-- Pilih Unit --</option>
+                  <option value="Pendaftaran">Loket Pendaftaran</option>
+                  <option value="Poli Umum / Dewasa & Lansia">Poli Umum / Dewasa &amp; Lansia</option>
+                  <option value="Poli KIA / Ibu & Anak">Poli KIA / Ibu &amp; Anak</option>
+                  <option value="Poli Gigi & Mulut">Poli Gigi &amp; Mulut</option>
+                  <option value="UGD 24 Jam / Rawat Inap">UGD 24 Jam / Rawat Inap</option>
+                  <option value="Laboratorium / Farmasi">Laboratorium / Farmasi</option>
+                </select>
+                <small class="field-err" id="err-ikm-unit" aria-live="polite"></small>
+              </div>
+
+              <div class="field">
+                <label for="ikm-catatan">Kesan atau Saran Singkat (Opsional)</label>
+                <textarea id="ikm-catatan" name="ikm_catatan" rows="3" maxlength="300" placeholder="Ceritakan pengalaman singkat Anda..."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg" id="btn-submit-ikm">
+                  Kirim Penilaian IKM
+                </button>
+              </div>
+
+              <div id="ikm-result" class="result-box" hidden aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- CONTACT & SECURITY INFO SIDEBAR -->
+          <aside class="contact-aside">
+            <div class="aside-card">
+              <h3>Kontak &amp; Lokasi Resmi</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="c-label">Alamat</span>
+                  <strong>Jl. Raya Garut–Tasik KM.08, Cilawu, Kabupaten Garut, Jawa Barat 44181</strong>
+                </li>
+                <li>
+                  <span class="c-label">Telepon / WhatsApp Resmi</span>
+                  <a href="tel:+6287747058044">+62 877-4705-8044</a>
+                </li>
+                <li>
+                  <span class="c-label">Email Resmi</span>
+                  <a href="mailto:puskesmascilawudtp@gmail.com">puskesmascilawudtp@gmail.com</a>
+                </li>
+                <li>
+                  <span class="c-label">Portal &amp; Media Sosial</span>
+                  <div class="social-links">
+                    <a href="https://pkm-cilawu.garutkab.go.id" target="_blank" rel="noopener noreferrer">pkm-cilawu.garutkab.go.id</a>
+                    <a href="https://www.instagram.com/puskesmas_cilawu/" target="_blank" rel="noopener noreferrer">Instagram @puskesmas_cilawu</a>
+                  </div>
+                </li>
+              </ul>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=UPT+Puskesmas+Cilawu+Garut+Jl+Raya+Garut+Tasik+KM+08" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-block">
+                Buka Petunjuk Arah Google Maps →
+              </a>
+            </div>
+
+            <div class="aside-card aside-security">
+              <div class="sec-head">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                <h3>Standar Keamanan Portal</h3>
+              </div>
+              <ul class="sec-list">
+                <li>Arsitektur statis terproteksi (bebas risiko SQL Injection &amp; celah panel admin).</li>
+                <li>Strict Content-Security-Policy (CSP), anti-clickjacking &amp; sanitasi input anti-XSS.</li>
+                <li>Foto publik bebas metadata EXIF/GPS &amp; tanpa skrip pelacak pihak ketiga.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <img src="assets/img/logo-cilawu.png" alt="Logo UPT Puskesmas Cilawu" class="brand-logo" width="52" height="52">
+          <div class="brand-text">
+            <span class="brand-name">UPT Puskesmas Cilawu</span>
+            <span class="brand-sub">Melayani dengan PASTI • Cilawu Sehat</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Fasilitas Kesehatan Tingkat Pertama (FKTP) milik Pemerintah Kabupaten Garut di bawah naungan Dinas Kesehatan Kabupaten Garut.
+        </p>
+      </div>
+
+      <div>
+        <h4>Tautan Cepat</h4>
+        <ul class="footer-links">
+          <li><a href="#layanan-ilp">Layanan ILP (Klaster 1–5)</a></li>
+          <li><a href="#jadwal-alur">Jadwal Poli &amp; UGD 24 Jam</a></li>
+          <li><a href="#alur-bpjs">Alur Pendaftaran &amp; BPJS</a></li>
+          <li><a href="#zona-integritas">Maklumat &amp; Zona Integritas</a></li>
+          <li><a href="#pengaduan">Pengaduan &amp; Survei IKM</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Kanal Pemerintah</h4>
+        <ul class="footer-links">
+          <li><a href="https://pkm-cilawu.garutkab.go.id" target="_blank" rel="noopener noreferrer">Website Resmi Garutkab</a></li>
+          <li><a href="https://www.lapor.go.id/" target="_blank" rel="noopener noreferrer">SP4N-LAPOR! Nasional</a></li>
+          <li><a href="https://www.instagram.com/puskesmas_cilawu/" target="_blank" rel="noopener noreferrer">Instagram @puskesmas_cilawu</a></li>
+          <li><a href=".well-known/security.txt">Kebijakan Keamanan (security.txt)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="footer-year">2026</span> UPT Puskesmas Cilawu, Kabupaten Garut. Seluruh hak cipta dilindungi.</p>
+        <p class="footer-sec-note">Dilindungi Standar Keamanan Web • Tanpa Cookie Pelacakan</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ACCESSIBLE LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup pratinjau gambar">✕</button>
+      <img src="" alt="" id="lightbox-img">
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP QUICK MENU -->
+  <div class="wa-fab-wrap" id="wa-fab-wrap">
+    <div class="wa-menu" id="wa-menu" hidden>
+      <div class="wa-menu-head">
+        <strong>Bantuan Cepat Puskesmas</strong>
+        <span>Pilih topik pertanyaan</span>
+      </div>
+      <a href="https://wa.me/6287747058044?text=Halo%20UPT%20Puskesmas%20Cilawu%2C%20saya%20ingin%20menanyakan%20jadwal%20poli%20hari%20ini." target="_blank" rel="noopener noreferrer" class="wa-menu-item">Info Jadwal Poli Hari Ini</a>
+      <a href="https://wa.me/6287747058044?text=Halo%20UPT%20Puskesmas%20Cilawu%2C%20saya%20membutuhkan%20informasi%20layanan%20UGD%20atau%20Persalinan%2024%20Jam." target="_blank" rel="noopener noreferrer" class="wa-menu-item">Info UGD &amp; Persalinan 24 Jam</a>
+      <a href="https://wa.me/6287747058044?text=Halo%20UPT%20Puskesmas%20Cilawu%2C%20saya%20ingin%20bertanya%20syarat%20pendaftaran%20BPJS%2FKIS." target="_blank" rel="noopener noreferrer" class="wa-menu-item">Syarat Pendaftaran &amp; BPJS</a>
+      <a href="#pengaduan" class="wa-menu-item wa-menu-item-alt" id="wa-to-form">Buka Formulir Pengaduan</a>
+    </div>
+    <button type="button" class="wa-fab" id="wa-fab" aria-expanded="false" aria-controls="wa-menu" aria-label="Buka menu bantuan WhatsApp">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>Tanya WA</span>
+    </button>
+  </div>
+
+  <script src="assets/js/security.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

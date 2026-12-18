@@ -1,0 +1,11 @@
+# OS & Editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*.tmp
+
+# Local environment / secrets (jangan pernah commit kredensial!)
+.env
+.env.*
+*.log
